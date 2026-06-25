@@ -1,0 +1,11 @@
+{
+  "has_pending_condition": true,
+  "assigned_condition": "run 10 km",
+  "conditions": [
+    "run 10 km",
+    "run 10 km",
+    "run 10 km"
+  ],
+  "minutes": 5,
+  "target_score": 50
+}

@@ -1,0 +1,6 @@
+# Recommended runtime: Python 3.12
+# Install dependencies with:
+#   python -m pip install pygame opencv-python
+
+pygame
+opencv-python

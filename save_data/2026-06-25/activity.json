@@ -1,0 +1,52 @@
+[
+  {
+    "time": "00:37:33",
+    "action": "game_start",
+    "detail": "Player started game (after intro video)"
+  },
+  {
+    "time": "00:37:52",
+    "action": "game_over_fire",
+    "detail": "Score: 0  Time: 00:14"
+  },
+  {
+    "time": "00:37:56",
+    "action": "game_restart",
+    "detail": "Player restarted after game over"
+  },
+  {
+    "time": "00:44:02",
+    "action": "challenge_start",
+    "detail": "Minutes:5  Target:50  Tasks:[run 10 km | run 10 km | run 10 km]"
+  },
+  {
+    "time": "00:44:29",
+    "action": "game_over_fire",
+    "detail": "Score: 13  Time: 00:26"
+  },
+  {
+    "time": "00:46:51",
+    "action": "game_over_fire",
+    "detail": "Score: 3  Time: 02:22"
+  },
+  {
+    "time": "00:47:07",
+    "action": "game_over_fire",
+    "detail": "Score: 0  Time: 00:15"
+  },
+  {
+    "time": "00:49:03",
+    "action": "challenge_lost",
+    "detail": "BestScore:13  Target:50  AssignedTask:run 10 km"
+  },
+  {
+    "time": "00:49:49",
+    "action": "parental_btn_clicked",
+    "detail": "Parental Control button pressed from main menu"
+  },
+  {
+    "time": "00:50:02",
+    "action": "parental_access",
+    "detail": "Parent accessed Parental Control panel"
+  }
+]
